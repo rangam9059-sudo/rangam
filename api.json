@@ -1,0 +1,24 @@
+{
+  "id": "usr_847392",
+  "name": "Lena Moreno",
+  "age": 29,
+  "email": "lena.moreno@example.com",
+  "isActive": true,
+  "signupDate": "2024-11-03T14:27:45Z",
+  "preferences": {
+    "theme": "dark",
+    "language": "en",
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    }
+  },
+  "roles": ["user", "beta_tester"],
+  "stats": {
+    "logins": 183,
+    "projectsCreated": 12,
+    "lastLoginIp": "192.168.1.42"
+  },
+  "tags": ["remote", "creative", "early-adopter"]
+}
